@@ -1,0 +1,94 @@
+/* Felső és középső menü + dropdown */
+
+.fejlec {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px 0;
+  z-index: 10;
+}
+
+.menu-gomb {
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  background-color: rgba(0,0,0,0.55);
+  padding: 10px 28px;
+  border-radius: 4px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.menu-gomb:hover {
+  background-color: green;
+  transform: translateY(-2px);
+}
+
+.kozep-menu {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Dropdown */
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 110%;
+  left: 0;
+  background: rgba(0,0,0,0.85);
+  min-width: 160px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.dropdown-content a:hover {
+  background: green;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.also-menu {
+  text-align: center;
+  padding: 18px 0;
+  background: rgba(0,0,0,0.45);
+  font-size: 14px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+.also-menu p {
+  margin: 0;
+  color: #ddd;
+  letter-spacing: 0.5px;
+}
+
+
+.also-menu a:hover {
+  color: #00ff88;
+}
+.kozep-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: nowrap;
+  margin-top: 10px;
+}
+
+.kozep-menu .menu-gomb,
+.kozep-menu .dropdown {
+  white-space: nowrap;
+}

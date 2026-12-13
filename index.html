@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home – Fashion Designer</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/modal.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+
+<video autoplay loop muted poster="media/hatter.jpg" src="media/video.mp4"></video>
+<video autoplay loop muted poster="media/hatter.jpg" src="media/video1.mp4"></video>
+<video autoplay loop muted poster="media/hatter.jpg" src="media/video2.mp4"></video>
+<video autoplay loop muted poster="media/hatter.jpg" src="media/video3.mp4"></video>
+
+<nav class="fejlec">
+  <a class="menu-gomb" href="index.html">Home</a>
+  <a class="menu-gomb" href="pages/fashion.html">Fashion</a>
+  <a class="menu-gomb" href="pages/kapcsolat.html">Contact</a>
+  <a class="menu-gomb" id="feliratkozasGomb">Subscribe</a>
+</nav>
+
+<div class="kozepe">
+  <h1>Fashion Designer</h1>
+
+  <div class="kozep-menu">
+    <a class="menu-gomb" href="pages/rolam.html">About Me</a>
+
+    <div class="dropdown">
+      <span class="menu-gomb">Websites ▾</span>
+      <div class="dropdown-content">
+        <a href="pages/weblapok.html">Websites</a>
+        <a href="pages/portfolio.html">Portfolio</a>
+      </div>
+    </div>
+
+    <a class="menu-gomb" href="pages/adomanyok.html">Donations</a>
+  </div>
+</div>
+
+<footer class="also-menu">
+  <p>© 2026 WebDesigner – All rights reserved. | Made in Budapest</p>
+</footer>
+
+<!-- Subscribe Modal -->
+<div class="modal-hatter" id="feliratkozasModal">
+  <div class="modal">
+    <div class="modal-fejlec">
+      <h3>Subscribe to the Newsletter</h3>
+      <span class="modal-bezar" id="modalBezar">&times;</span>
+    </div>
+
+    <form id="feliratkozasForm">
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="Email address" required>
+      <textarea placeholder="Message (optional)"></textarea>
+      <div class="modal-gomb">
+        <button type="submit">Subscribe</button>
+      </div>
+    </form>
+
+    <div class="map-wrapper">
+      <iframe
+        loading="lazy"
+        allowfullscreen
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10776.5413849482!2d19.048116!3d47.497912">
+      </iframe>
+    </div>
+  </div>
+</div>
+
+<script src="js/menu.js"></script>
+<script src="js/modal.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

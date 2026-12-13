@@ -1,0 +1,33 @@
+/* Videó háttér + alap elrendezés */
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  z-index: -100;
+}
+
+.kozepe {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 25px;
+}
+
+footer.fejlec {
+  background: rgba(0,0,0,0.4);
+  padding: 10px;
+  font-size: 14px;
+}

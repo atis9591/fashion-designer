@@ -1,0 +1,36 @@
+/* Oldalak tartalmi stílusai */
+
+.oldal-container {
+  max-width: 900px;
+  margin: 120px auto 40px;
+  background: rgba(0,0,0,0.55);
+  padding: 25px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.oldal-container p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.kartyak {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.kartya {
+  background: rgba(255,255,255,0.08);
+  padding: 15px;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.15);
+  backdrop-filter: blur(4px);
+  text-align: left;
+}
+
+.kartya h3 {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
